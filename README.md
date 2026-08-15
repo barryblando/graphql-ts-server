@@ -1,10 +1,12 @@
+
+
 # GraphQL TS Server Boilerplate
 
 Steps to run this repo:
 
 1. Run `yarn install` command
 2. Setup database settings inside `ormconfig.ts` file
-3. Setup .env
+3. Setup a `.env` file in the project root
 
    ```env
    TYPEORM_HOST=
